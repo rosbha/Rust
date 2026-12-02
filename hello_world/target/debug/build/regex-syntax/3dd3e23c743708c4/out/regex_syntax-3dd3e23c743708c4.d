@@ -1,0 +1,10 @@
+/home/roshan-bhatta/Documents/Rust/hello_world/target/debug/build/regex-syntax/3dd3e23c743708c4/out/regex_syntax-3dd3e23c743708c4.d: /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs
+
+/home/roshan-bhatta/Documents/Rust/hello_world/target/debug/build/regex-syntax/3dd3e23c743708c4/out/libregex_syntax-3dd3e23c743708c4.rlib: /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs
+
+/home/roshan-bhatta/Documents/Rust/hello_world/target/debug/build/regex-syntax/3dd3e23c743708c4/out/libregex_syntax-3dd3e23c743708c4.rmeta: /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs /home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs
+
+/home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/lib.rs:
+/home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/literals.rs:
+/home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/parser.rs:
+/home/roshan-bhatta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/regex-syntax-0.3.9/src/unicode.rs:
