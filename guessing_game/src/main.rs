@@ -11,7 +11,10 @@ fn main() {
         io::stdin()
             .read_line(&mut guess)
             .expect("failed to read the number from the terminal");
-        let guess: u32 = guess.trim().parse().expect("Please Enter the no!");
+        let guess: u32 = match guess.trim().parse() {
+            Ok(num) => num,
+            Err(_) => continue,
+        };
 
         println!("Your guessed num is {guess}");
         println!("########");
